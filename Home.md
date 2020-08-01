@@ -14,15 +14,20 @@ Entpacken Sie die zip Datei und laden Sie das Verzeichnis "multilang" mit allen 
 Ersetzen Sie in ihren Template den Aufruf der Funktion "languagemenu" durch den Aufruf von "languagemenu2".
 usage in a template
 
+![php echo languagemenu2](usage.png)
+
 Damit der Verweis auf Übersetzungen funktioniert, muss für jede Seite ein über alle Sprachen hinweg identischer, eindeutiger Name gesetzt werden. Das wird im Editiermodus im Tab "Language" gemacht.
 Tab 'Translation'
+
+![](set_property.png)
 
 ## Übersicht über übersetzte Seiten
 
 Um zu kontrollieren, welche Seiten der Webseite bereits übersetzt wurden und wo noch Arbeit notwendig ist, bietet das Plugin eine Übersicht an. Man erreicht sie, wenn man im Admin-Bereich das Plugin "multilang" auswählt.
 
 In der Tabelle mit der Übersicht lassen sich die Fähnchen anklicken, und man kann so schnell zur der Übersicht einer anderen Sprache wechseln.
-translation overview table
+
+![Tabelle mit Liste der Übersetzungen](table.png)
 
 ## Haftungsausschluss
 
